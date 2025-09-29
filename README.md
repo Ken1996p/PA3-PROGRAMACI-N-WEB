@@ -1,64 +1,34 @@
-# 📑 Proyecto CRUD con Optimización de Consultas
+# PA1-PROGRAMACION WEB
+PROYECTO 1 PW
+# Proyecto 1
 
-## 1. Descripción de la Aplicación
-Este proyecto es una **aplicación web CRUD** (Create, Read, Update, Delete) desarrollada en **Node.js con Express** para el backend, conectada a una base de datos **MongoDB**.  
-La aplicación permite:
-- Registrar productos con sus datos principales.  
-- Consultar y listar todos los productos disponibles.  
-- Actualizar información de un producto existente.  
-- Eliminar productos de la base de datos.  
+Este proyecto de **Programación Web**.  
+Incluye la integración de **Bootstrap 5**, **Font Awesome**, un **carrito de compras sincronizado** entre páginas, y mejoras de accesibilidad.
 
-El frontend se comunica con el backend a través de una **API REST** (`/api/products`), garantizando la interacción entre cliente y servidor.
+## 📌 Descripción
+El sitio web está diseñado para ser **responsivo**, **accesible** y **fácil de usar**.  
+Cuenta con múltiples páginas (`index.html`, `nosotros.html`, `servicios.html`, `ofertas.html`, `contacto.html`) conectadas por una **barra de navegación unificada**.
 
----
+## 🚀 Tecnologías utilizadas
+- **HTML5** para la estructura del contenido.
+- **CSS3** (archivo unificado `css/styles.css`) para estilos y animaciones.
+- **JavaScript** (`js/main_cart.js`) para la lógica del carrito y sincronización con `localStorage`.
+- **Bootstrap 5** para el diseño responsivo y componentes.
+- **Font Awesome** para íconos.
+- **LocalStorage** para mantener el estado del carrito entre páginas.
 
-## 2. Desafíos de Optimización Encontrados
-Durante el desarrollo se identificaron los siguientes retos:  
-- Velocidad de respuesta al realizar búsquedas en colecciones extensas.  
-- Manejo de múltiples solicitudes simultáneas hacia la base de datos.  
-- Estructuración del esquema de datos, evitando campos redundantes.  
-- Prevención de bloqueos o demoras en operaciones CRUD.  
+## 🛒 Funcionalidad del carrito
+- **Agregar producto**: Los botones con la clase `.add-to-cart` y atributos `data-name` y `data-price` permiten añadir productos.
+- **Animación llamativa**: El ícono del carrito rebota y el contador parpadea al agregar un producto.
+- **Carrito desplegable**: Muestra nombre y precio de cada producto.
+- **Sincronización**: El contenido del carrito se mantiene al cambiar de página o recargar.
+- **Vaciar carrito**: Botón para eliminar todos los productos.
+- **Total**: Calcula el monto total de los productos añadidos.
 
----
-
-## 3. Estrategias de Optimización Aplicadas
-- **Índices en MongoDB** en campos clave (`nombre`, `categoria`).  
-- **Consultas específicas con proyección** para devolver solo lo necesario.  
-- **Manejo de errores con try/catch** para mayor estabilidad.  
-- **Paginación** en consultas grandes para optimizar la carga.  
-- **Conexión persistente con Mongoose** para mejorar la eficiencia.  
-
----
-
-## 4. Herramientas y Tecnologías
-- **Node.js + Express** → Backend y rutas CRUD.  
-- **MongoDB + Mongoose** → Gestión de datos no relacional.  
-- **Dotenv** → Variables de entorno.  
-- **CORS** → Comunicación segura entre frontend y backend.  
-- **Nodemon** → Entorno de desarrollo.  
-- **MongoDB Compass** → Visualización de datos.  
-
----
-
-## 5. Resultados de las Optimizaciones
-| Operación             | Antes de Optimizar | Después de Optimizar |
-|------------------------|--------------------|-----------------------|
-| Consulta de productos  | Alta latencia      | Respuesta más rápida con índices |
-| Inserción de datos     | Correcta pero lenta | Mejor rendimiento con conexión persistente |
-| Lectura de documentos  | Campos innecesarios | Proyección de campos específicos |
-| Manejo de duplicados   | Riesgo de repetición | Validación con esquema Mongoose |
-
----
-
-## 6. Conclusiones
-Este proyecto cumple con los **requisitos de la Unidad 3**:  
-- Implementa un CRUD funcional.  
-- Identifica y documenta los desafíos de optimización.  
-- Aplica estrategias efectivas para mejorar consultas.  
-- Utiliza herramientas modernas para optimización en MongoDB.  
-
-✅ La aplicación es **funcional, eficiente y cumple con todos los objetivos planteados**.
-
----
-
+## 🎨 Mejoras visuales y de accesibilidad
+- Navbar responsiva en todas las páginas.
+- Botón **Back to top** (⬆) en la parte inferior derecha.
+- Contraste mejorado y foco visible para elementos interactivos.
+- Estructura semántica con etiquetas HTML apropiadas.
+- Etiquetas `aria-label` para mejorar accesibilidad del carrito.
 
